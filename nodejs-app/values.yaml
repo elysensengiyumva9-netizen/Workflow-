@@ -1,0 +1,6 @@
+service:
+  type: NodePort
+  port: 8080       # external port
+  targetPort: 3000 # container port
+  nodePort: 30008  # fixed node port
+
